@@ -12,7 +12,7 @@
             "dist": {
                 "type": "path",
                 "url": "../pizza-library",
-                "reference": "4239cd13eccf94db4925b86ec46760086b3e3c6c"
+                "reference": "b94dbfd3e4f7efcdd3d91ebf1bfc71f440ce86bc"
             },
             "require-dev": {
                 "phpstan/phpstan": "^2.4",
